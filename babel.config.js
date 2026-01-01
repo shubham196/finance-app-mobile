@@ -20,9 +20,11 @@ module.exports = function (api) {
             '@/theme': './src/theme',
             '@/types': './src/types',
             '@/assets': './src/assets',
+            '@/data': './src/data',
           },
         },
       ],
+      'react-native-reanimated/plugin',
     ],
   };
 };
